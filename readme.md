@@ -1,5 +1,5 @@
 # Spotify Web Player Clone
-![Spotify Clone Screenshot](assests/screenshot.png)
+
 A responsive, lightweight front-end clone of the Spotify Web Player desktop interface. This project was built **100% hand-coded from scratch** purely for educational and learning purposes. It replicates the premium dark-themed aesthetic of the desktop application while introducing custom layout refinements and independent code enhancements without relying on heavy external CSS or UI frameworks.
 
 ---
@@ -30,3 +30,6 @@ Since this project is built entirely on native web standards, you can run it ins
 1. Clone this repository to your local system:
    ```bash
    git clone https://github.com/hariszahidrana/Spotify_Clone_Custom-Twists.git
+
+<img width="1918" height="907" alt="image" src="https://github.com/user-attachments/assets/d6b2e772-0f43-4e9e-816f-7475442a9e62" />
+
